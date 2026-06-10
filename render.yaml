@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: phantrongqui-portfolio
+    env: static
+    # Website sử dụng HTML/CSS/JS thuần nên không cần lệnh build
+    buildCommand: echo "No build required"
+    
+    # Thư mục chứa code public chính là thư mục gốc hiện tại
+    staticPublishPath: ./
